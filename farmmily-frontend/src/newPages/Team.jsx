@@ -6,7 +6,7 @@ const teamMembers = [
   {
     id: "vijayakumar",
     name: "Vijayakumar Arumugam",
-    role: "Director",
+    role: "Managing Director",
     din: "11253864",
     image: "/images/ppl/vijay1.jpg",
     bio1: "Vijayakumar Arumugam directs Farmmmily's technical and field operations, translating strategic plans into successful on-ground execution. He brings nearly four decades of distinguished experience from the Agricultural Engineering Department, Government of Tamil Nadu, where he retired as a Superintendent Engineer. His extensive field knowledge is backed by an M.Tech in Farm Power Engineering and an MBA in Agri-Business, both from TNAU, Coimbatore.",
@@ -17,7 +17,7 @@ const teamMembers = [
   {
     id: "sibi-selvan",
     name: "Sibi Selvan C",
-    role: "Director",
+    role: "Executive Director",
     din: "11253863",
     image: "/images/ppl/sibi1.jpg",
     bio1: "Sibi Selvan C leads Farmmily's corporate strategy, business development, and general administration. A Mechanical Engineer from PSG College of Technology, he is responsible for executing the company’s market expansion strategy—supporting growth through diverse channels and strategic market collaborations—while ensuring operational excellence across all ventures.",
@@ -75,7 +75,7 @@ const Team = () => {
 
   const showPrev = () =>
     setCurrentIndex(
-      (prev) => (prev - 1 + teamMembers.length) % teamMembers.length
+      (prev) => (prev - 1 + teamMembers.length) % teamMembers.length,
     );
 
   const showNext = () =>
@@ -113,8 +113,8 @@ const Team = () => {
 
           {/* Directors */}
           <section className="mb-16 w-full">
-            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 border-l-4 border-green-600 pl-4 mb-8">
-              Our Directors
+            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 text-center mb-8">
+              Board of Directors
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 w-full">
               {teamMembers.slice(0, 2).map((member, index) => (
@@ -140,16 +140,44 @@ const Team = () => {
           </section>
 
           {/* Advisors */}
-          <section className="w-full">
-            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 border-l-4 border-green-600 pl-4 mb-8">
-              Our Senior Leadership
+          <section className="mb-16 w-full">
+            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 text-center mb-8">
+              Senior Leadership
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full">
-              {teamMembers.slice(2).map((member, index) => (
+              {teamMembers.slice(2, 4).map((member, index) => (
                 <div
                   key={member.id}
                   className="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 cursor-pointer p-10 flex flex-col items-center justify-center text-center w-full"
                   onClick={() => openModal(index + 2)}
+                >
+                  <img
+                    src={member.image}
+                    alt={member.name}
+                    className="w-44 h-44 md:w-56 md:h-56 rounded-full object-contain shadow-sm mb-6 bg-white"
+                  />
+                  <h3 className="text-xl md:text-2xl font-semibold text-gray-900">
+                    {member.name}
+                  </h3>
+                  <p className="text-green-600 font-medium text-base md:text-lg">
+                    {member.role}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          {/* Operations & Technical Specialists */}
+          <section className="w-full">
+            <h2 className="text-2xl md:text-3xl font-semibold text-gray-900 text-center mb-8">
+              Operations & Technical Specialists
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-8 w-full">
+              {teamMembers.slice(4).map((member, index) => (
+                <div
+                  key={member.id}
+                  className="bg-white rounded-xl shadow-lg hover:shadow-2xl transition duration-300 cursor-pointer p-10 flex flex-col items-center justify-center text-center w-full"
+                  onClick={() => openModal(index + 4)}
                 >
                   <img
                     src={member.image}
