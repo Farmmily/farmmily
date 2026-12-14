@@ -44,6 +44,22 @@ const teamMembers = [
     bio2: "His three decades of experience in the Crop Protection industry (MNCs) focused on the evaluation and market development activities for the promotion and marketing of Crop Protection products, including insecticides, fungicides, herbicides, nematicides, and biostimulants.",
     bio3: "His expertise also covers Indian regulatory affairs (facilitating new product registrations) and a specialized, high-level focus on biopesticides, having advised numerous national and international companies on establishing and marketing their bio-product portfolios in India.",
   },
+  {
+    id: "gabrial-manohar",
+    name: "L. Gabrial Manohar",
+    role: "Project Coordinator - Horticulture & Agriculture",
+    image: "/images/ppl/gabrial.PNG",
+    bio1: "An experienced agricultural professional specializing in Ultra-High Density (UHD) and High-Density Planting (HDP) fruit orchards, precision irrigation automation, and comprehensive farm maintenance operations. He brings deep international and corporate agronomic expertise, having managed large-scale mango and tissue-culture banana plantations in Malaysia as well as a 1,500-acre UHD mango farm during his tenure with Jain Irrigation.",
+    bio2: "At Farmmily, he coordinates end-to-end horticultural and agricultural projects—overseeing turnkey orchard development, canopy management, drip fertigation installations, and annual farm maintenance protocols to transform barren land into high-yielding commercial estates.",
+  },
+  {
+    id: "sasti-sudhan",
+    name: "S. Sasti Sudhan",
+    role: "Senior Agriculture Chemist",
+    image: "/images/ppl/sakthi.PNG",
+    bio1: "An M.Sc. Chemistry graduate with extensive experience in agricultural chemistry, soil and water diagnostics, bio-fertilizer formulation, and large-scale farm operations. He previously served as Senior Laboratory In-charge at the Udumalpet Coconut Farmers Producer Company Limited (affiliated with the Coconut Development Board), led an agricultural clinic specializing in custom crop-nutrition formulations and integrated farming, and handled high-precision environmental and mercury analysis using Zeeman spectroscopy at Hindustan Unilever Ltd., Kodaikanal.",
+    bio2: "At Farmmily, he oversees on-field agronomic operations, soil and water health diagnostics, bio-input quality assurance, and large-scale farm management protocols to maximize sustainable crop productivity.",
+  },
 ];
 
 const Team = () => {
